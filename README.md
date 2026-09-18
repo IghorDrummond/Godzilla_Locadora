@@ -140,7 +140,7 @@ A busca aceita parte do título. `/locadora/godzilla/kong` traz todo filme que t
 | Método | Rota | Acesso |
 |---|---|---|
 | POST | `/godzilla` | autenticado |
-| PUT | `/api/v1/locacao` | autenticado |
+| PUT | `/api/v1/locacao/devolver` | autenticado |
 | GET | `/api/v1/locacao/{pagina}` | Admin |
 | GET | `/api/v1/locacao/{id}` | o dono ou Admin |
 
