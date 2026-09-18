@@ -1,0 +1,6 @@
+@GodzillaAPI_HostAddress = http://localhost:5023
+
+GET {{GodzillaAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
